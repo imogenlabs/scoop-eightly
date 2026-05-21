@@ -1,12 +1,12 @@
 {
-  "version": "2.0.0",
+  "version": "1.0.0-beta1",
   "description": "Lightweight Docker management agent for Eight.ly OS",
   "homepage": "https://eight.ly",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/smashingtags/eightly-agent/releases/download/v2.0.0/eightly-agent-windows-amd64.exe",
-      "hash": "PLACEHOLDER"
+      "url": "https://github.com/smashingtags/eightly-agent/releases/download/v1.0.0-beta1/eightly-agent-windows-amd64.exe",
+      "hash": "d4a925b8351cf930ab6b2ea7d4cf02ebcf954790d8147aca3307286ae12102d0"
     }
   },
   "bin": [["eightly-agent-windows-amd64.exe", "eightly-agent"]],
