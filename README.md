@@ -7,7 +7,7 @@
 ## Install
 
 ```powershell
-scoop bucket add eightly https://github.com/smashingtags/scoop-eightly
+scoop bucket add eightly https://github.com/imogenlabs/scoop-eightly
 scoop install eightly-agent
 ```
 
